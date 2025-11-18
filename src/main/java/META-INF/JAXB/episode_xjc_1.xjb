@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="3.0" xmlns="https://jakarta.ee/xml/ns/jaxb">
+  <!--
+
+Ce fichier a été généré par Eclipse Implementation of JAXB, v3.0.0 
+Voir https://eclipse-ee4j.github.io/jaxb-ri 
+Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
+Généré le : 2025.11.18 à 01:54:15 PM EET 
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://www.groupeisi.com/banque">
+    <schemaBindings map="false">
+      <package name="com.groupeisi.soap.generated"/>
+    </schemaBindings>
+    <bindings scd="tns:addClientRequest">
+      <class ref="com.groupeisi.soap.generated.AddClientRequest"/>
+    </bindings>
+    <bindings scd="~tns:clientInfo">
+      <class ref="com.groupeisi.soap.generated.ClientInfo"/>
+    </bindings>
+    <bindings scd="tns:ClientResponse">
+      <class ref="com.groupeisi.soap.generated.ClientResponse"/>
+    </bindings>
+    <bindings scd="~tns:serviceStatus">
+      <class ref="com.groupeisi.soap.generated.ServiceStatus"/>
+    </bindings>
+    <bindings scd="tns:getSoldeRequest">
+      <class ref="com.groupeisi.soap.generated.GetSoldeRequest"/>
+    </bindings>
+    <bindings scd="tns:SoldeResponse">
+      <class ref="com.groupeisi.soap.generated.SoldeResponse"/>
+    </bindings>
+    <bindings scd="tns:addTransferRequest">
+      <class ref="com.groupeisi.soap.generated.AddTransferRequest"/>
+    </bindings>
+    <bindings scd="~tns:transferInfo">
+      <class ref="com.groupeisi.soap.generated.TransferInfo"/>
+    </bindings>
+    <bindings scd="tns:TransferResponse">
+      <class ref="com.groupeisi.soap.generated.TransferResponse"/>
+    </bindings>
+    <bindings scd="tns:addPaymentRequest">
+      <class ref="com.groupeisi.soap.generated.AddPaymentRequest"/>
+    </bindings>
+    <bindings scd="~tns:paymentInfo">
+      <class ref="com.groupeisi.soap.generated.PaymentInfo"/>
+    </bindings>
+    <bindings scd="tns:PaymentResponse">
+      <class ref="com.groupeisi.soap.generated.PaymentResponse"/>
+    </bindings>
+  </bindings>
+</bindings>
+
